@@ -62,4 +62,4 @@ If this policy changes, the new version will be published in this repository wit
 
 ## Contact
 
-Questions about this policy: open an issue on the project's GitHub page, or write to YOUR-EMAIL-HERE.
+Questions about this policy: open an issue on the project's GitHub page, or write to m.farrel2222@gmail.com.
