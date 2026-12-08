@@ -4,6 +4,8 @@ A browser extension that interrupts the urge to look up an ex. When your own bro
 
 Local first. No account, no server, no analytics. Everything stays on your device.
 
+![The pause overlay from the demo page: a line you chose, with Take me back and Continue anyway](docs/screenshots/pause.png)
+
 > This is a self-help tool, not therapy or medical care. If things feel heavy, talk to someone: [findahelpline.com](https://findahelpline.com) lists local helplines.
 
 ## How it works
